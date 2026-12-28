@@ -1,20 +1,20 @@
 class Card:
 
     vals = {"2": 2, "3": 3, "4": 4, "5": 5, "6": 6, "7": 7, "8": 8, "9": 9, "10": 10, "J": 10, "Q": 10, "K": 10, "A": 11}
-    
-    def __init__(self, rank, face):
+    SUITS = ["Spades" , "Hearts", "Diamonds", "Clubs"]
+    RANKS = list(vals)
+
+
+    def __init__(self, rank, suit):
         self.rank = rank
-        self.face = face
+        self.suit = suit
 
     def value(self):
-        return vals[self.rank]
+        return self.vals[self.rank]
 
     def __str__(self):
-        return f"{self.rank} of {self.face}"
+        return f"{self.rank} of {self.suit}"
 
 
-c = Card("K", "spades")
-print(c)           # K of spades
-print(c.value())   # 10
-print(Card("A", "hearts").value())   # 11
+
         
